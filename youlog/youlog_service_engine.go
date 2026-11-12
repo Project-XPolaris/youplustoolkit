@@ -4,6 +4,7 @@ import (
 	"context"
 	"encoding/json"
 	"errors"
+	hlog "github.com/allentom/harukap/plugins/youlog"
 	grpcpool "github.com/processout/grpc-go-pool"
 	"github.com/project-xpolaris/youplustoolkit/youlog/logservice"
 	"google.golang.org/grpc"
@@ -23,7 +24,7 @@ func (e *YouLogEngine) Init() error {
 	return e.client.Init()
 }
 
-func (e *YouLogEngine) WriteLog(context context.Context, scope *Scope, message string, level int64) error {
+func (e *YouLogEngine) WriteLog(context context.Context, scope *hlog.Scope, message string, level int64) error {
 	client, conn, err := e.client.GetClient()
 	if err != nil {
 		return err
