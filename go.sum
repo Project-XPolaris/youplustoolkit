@@ -17,6 +17,8 @@ github.com/allentom/haruka v0.0.0-20250324023726-ffbd18674973 h1:VJzWd3zUTiDMhKk
 github.com/allentom/haruka v0.0.0-20250324023726-ffbd18674973/go.mod h1:m6YIxPTs37XD9PnOT+heNDRUIVapbhCSknMjGOeAFR8=
 github.com/allentom/harukap v0.2.0 h1:eSOxqy3B6TXDAK4RQ+lSIsQHMIpq8LP/17ZUAQLAnxo=
 github.com/allentom/harukap v0.2.0/go.mod h1:hzKbp4yaO3a9zp+tnroQoOuXltpHukGUfotst9wegzk=
+github.com/allentom/harukap v0.3.0 h1:pluc38CxnpPgPbx/2rAZQaTxuPXWFBozaFn9QP8dDPk=
+github.com/allentom/harukap v0.3.0/go.mod h1:hzKbp4yaO3a9zp+tnroQoOuXltpHukGUfotst9wegzk=
 github.com/beorn7/perks v1.0.1 h1:VlbKKnNfV8bJzeqoa4cOKqO6bYr3WgKZxO8Z16+hsOM=
 github.com/beorn7/perks v1.0.1/go.mod h1:G2ZrVWU2WbWT9wwq4/hrbKbnv/1ERSJQ0ibhJ6rlkpw=
 github.com/buger/jsonparser v1.1.1 h1:2PnMjfWD7wBILjqQbt530v576A/cAbQvEW9gGIpYMUs=
