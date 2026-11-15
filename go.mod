@@ -4,7 +4,7 @@ go 1.24.0
 
 require (
 	github.com/allentom/haruka v0.0.0-20250324023726-ffbd18674973
-	github.com/allentom/harukap v0.0.0-20260726191631-e9e3c35b5601
+	github.com/allentom/harukap v0.2.0
 	github.com/go-resty/resty/v2 v2.16.5
 	github.com/mitchellh/mapstructure v1.5.0
 	github.com/processout/grpc-go-pool v1.2.1
@@ -68,4 +68,3 @@ require (
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
 
-replace github.com/allentom/harukap => ../../harukap
